@@ -46,28 +46,28 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-![Screen Shot](https://imgur.com/a/GHT2BVz)
+![Screen Shot](https://i.imgur.com/GHT2BVz)
 
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-![Screen Shot](https://imgur.com/a/En8Et3F)
+![Screen Shot](https://i.imgur.com/En8Et3F.png)
 
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-![Screen Shot](https://imgur.com/a/En8Et3F)
+![Screen Shot](https://i.imgur.com/En8Et3F.png)
 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
-![Screen Shot](https://imgur.com/kqsIgvT)
+![Screen Shot](https://i.imgur.com/kqsIgvT.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Imgur](https://i.imgur.com/t2M3eRk.png)
 
 *This screen shot needs replacing by the students own unit testing*
 
