@@ -88,14 +88,19 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & Repeat | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message & Repeat | This did actually work granting me a negative number, but I proceeded to fix it by adding (0 <= 1) to my code |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & Repeat | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
+1. An Improvement on this code would be to optimise the conversions for all 30 conversions.
 2. Improvement, Extension or limitation
+2. A Limitation of this program would be the fact that it's limited to only units of distance / measurements when the concept could work for any unit conversion.
 3. Improvement, Extension or limitation
+3. A useful extension that could be added to the application could be a library of pre-determined conversion rates, thus having the capability to optimise code and increase the potential usability of the application.
 4. Improvement, Extension or limitation
+4. Another limitation of the application would be it's UI, since it is console based all you have to interact with is a text box.
 5. Improvement, Extension or limitation
+5. An Improvement to this application would be having it be re-playable after finishing a full execution.
