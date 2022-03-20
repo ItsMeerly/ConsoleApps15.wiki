@@ -58,15 +58,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Please replace this example console screen shot*    
 
 ![BMI Calculator](https://github.com/ItsMeerly/ConsoleApps15/blob/master/ConsoleAppProject/Images/image_2022-03-20_230733.png)
-![BMI Calculator](https://github.com/ItsMeerly/ConsoleApps15/blob/master/ConsoleAppProject/Images/image_2022-03-20_231018.png)       
 
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
+![BMI Calculator](https://github.com/ItsMeerly/ConsoleApps15/blob/master/ConsoleAppProject/Images/image_2022-03-20_231018.png)
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
+![BMI Calculator](https://github.com/ItsMeerly/ConsoleApps15/blob/master/ConsoleAppProject/Images/image_2022-03-20_231437.png)       
+     
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -75,6 +71,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
